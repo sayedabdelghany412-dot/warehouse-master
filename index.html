@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Warehouse Master — Can You Run a Warehouse? | Sayed Abdelghany</title>
+  <meta name="description" content="Warehouse Master — an interactive warehouse management training and gaming platform. Individual games, team competitions, classroom games and warehouse simulations.">
+  <meta name="author" content="Sayed Abdelghany — Supply Chain Excellence">
+  <meta name="copyright" content="© Sayed Abdelghany | Supply Chain Excellence — All Rights Reserved">
+  <meta name="theme-color" content="#172B43">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%23172B43'/%3E%3Cpath d='M4 20V10l8-4.5 8 4.5v10M7.5 20v-6h9v6M7.5 17h9' fill='none' stroke='%23D6A64B' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Warehouse Master">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/" aria-label="Warehouse Master home">
+      <span class="brand-mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V9l9-5 9 5v12M7 21v-7h10v7M7 17.5h10"/></svg></span>
+      <span class="brand-text"><strong data-notr>WAREHOUSE MASTER</strong><small>Can You Run a Warehouse?</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu">&#9776;</button>
+    <nav class="nav" id="nav">
+      <a href="#/" data-r="">Home</a>
+      <a href="#/cat/individual" data-r="cat/individual">Individual</a>
+      <a href="#/cat/team" data-r="cat/team">Team</a>
+      <a href="#/cat/classroom" data-r="cat/classroom">Classroom</a>
+      <a href="#/cat/sim" data-r="cat/sim">Simulations</a>
+      <a href="#/leaderboard" data-r="leaderboard">Leaderboard</a>
+      <a href="#/trainer" data-r="trainer">Trainer</a>
+    </nav>
+    <div class="top-actions">
+      <a class="player-chip" id="playerChip" href="#/profile"></a>
+      <button class="btn icon" id="projBtn" title="Projector mode (larger text)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v12H3zM8 20h8M12 16v4"/></svg></button>
+    </div>
+  </header>
+
+  <main id="app" class="container" aria-live="polite"></main>
+
+  <!-- Ownership credit — always visible, including full-screen presentation mode -->
+  <footer class="brandbar" id="brandbar" data-notr>
+    <div class="owner"><strong>Sayed Abdelghany</strong><span class="sep"></span><span>Supply Chain Excellence</span></div>
+    <div class="rights">© All Rights Reserved | Warehouse Master Training Edition</div>
+  </footer>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <noscript><p style="padding:20px">Warehouse Master needs JavaScript enabled.</p></noscript>
+  <script src="js/data.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/scenes.js"></script>
+  <script src="js/games.js"></script>
+  <script src="js/interactive.js"></script>
+  <script src="js/sims.js"></script>
+  <script src="js/lang-ar.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/effects.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
